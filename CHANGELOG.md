@@ -218,3 +218,9 @@ What's New in This Release:
 [VWO Insights SDK v2.7.2] 
 ✨ What’s New
    • Bug fixes and Performance optimizations.
+
+
+[VWO Insights SDK v2.7.5] 
+✨ What’s New
+   • Integration with Feature Experimentation SDK to support pre-segmentation based on survey response.
+

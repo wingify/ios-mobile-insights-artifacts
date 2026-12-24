@@ -1,7 +1,7 @@
 // swift-tools-version:5.5
 import PackageDescription
 
-let version = "2.7.2"
+let version = "2.7.5"
 
 let package = Package(
     name: "VWO_Insights",
@@ -24,7 +24,7 @@ let package = Package(
         .binaryTarget(
             name: "VWO_Insights",
             url: "https://github.com/wingify/ios-mobile-insights-artifacts/raw/\(version)/VWO_Insights.xcframework.zip",
-            checksum: "937e35fd7093186ebe2e1af9e230adec3391345e84d3349b9e6e776ef5fde719")
+            checksum: "255c29f18f0b460b9d2e810ef75947379c574e7e05e0ec88f21fd5a3d6014700")
         
     ]
 )
